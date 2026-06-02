@@ -1,0 +1,41 @@
+/* WhatsApp Dark design tokens */
+:root {
+  --bg-primary: #111b21;
+  --bg-secondary: #202c33;
+  --bg-surface: #2a3942;
+  --bg-hover: #2a3942;
+
+  --text-primary: #e9edef;
+  --text-secondary: #8696a0;
+  --text-muted: #667781;
+
+  --accent: #00a884;
+  --accent-hover: #06cf9c;
+
+  --bubble-sent: #005c4b;
+  --bubble-received: #202c33;
+
+  --border: #222e35;
+  --input-bg: #2a3942;
+
+  --sidebar-width: 360px;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Dev placeholder */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}

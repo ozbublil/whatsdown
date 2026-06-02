@@ -1,0 +1,54 @@
+.input-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.input-bar__field {
+  flex: 1;
+  padding: 10px 16px;
+  background: var(--input-bg);
+  border: none;
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 0.925rem;
+  font-family: inherit;
+  outline: none;
+  transition: background 0.1s;
+}
+
+.input-bar__field::placeholder {
+  color: var(--text-muted);
+}
+
+.input-bar__field:focus {
+  background: var(--bg-surface);
+}
+
+.input-bar__send {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.input-bar__send:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.input-bar__send:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
